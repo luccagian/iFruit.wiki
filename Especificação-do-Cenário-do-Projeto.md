@@ -85,4 +85,7 @@ O sistema confirma a assinatura, exibe os dados da entrega e apresenta o número
 ## Pagamento
 - > Atributos: pagamentoId, valor, metodo, statusPagamento(Pendente, Aprovado), tokenCartao, nomeTitular, assinaturaId;
 
+# Vídeo Explicativo
+link (YouTube) = https://youtu.be/OTf_xURELyk
+
 
