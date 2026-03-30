@@ -113,6 +113,10 @@ O sistema confirma a assinatura, exibe os dados da entrega e apresenta o número
 - > Atributos: termoId, versao, dataAceite, clienteId, aceito;
 
 
+# Diagrama de Classes
+<img width="1080" height="967" alt="ZLLBQzj04Bxlhn2-50e9AVJOGeIYKeFh13lqFf4cOibgLrdjcjB7kJ-iVwopBscLM10Vx7b-yzYPyVLeG1lR2pO-SJc0Xhve18nZQOpc3zRWjb7oo7zYSSNOk-BpkKzHxShZiJwUrpBc0OjAS9G6Yr-ie12UthP4IzMZ4w6m0ZJxCzchbdVgEsh-o1jeG0LFB_MEWIIY1GFrZu5hP" src="https://github.com/user-attachments/assets/38c8efe1-e3b6-42d1-a17b-95f04ea69a33" />
+
+
 
 # Vídeo Explicativo
 link (YouTube) = https://youtu.be/OTf_xURELyk
