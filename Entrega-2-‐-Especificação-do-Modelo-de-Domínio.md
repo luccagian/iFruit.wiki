@@ -61,29 +61,58 @@ O sistema confirma a assinatura, exibe os dados da entrega e apresenta o número
 
 # Lista de Classes
 
-## Assinante
-- > Atributos: assinanteId, nome, celular, codigoVerificacao;
+## Cliente
+- > Atributos: clienteId, nome, celular;
+
+## Codigo Verificacao
+- > Atributos: codigoId, codigo, dataExpiracao, clienteId;
 
 ## Plano
 - > Atributos: planoId, nome, valor, qtdFrutas, qtdLegumes, qtdVerduras;
 
 ## Assinatura
-- > Atributos: assinaturaId, statusAssinatura(Aguardando, Aprovada), dataInicio, numeroProtocolo, assinanteId, planoId;
+- > Atributos: assinaturaId, status(Aguardando, Aprovada), dataInicio, numeroProtocolo, clienteId, planoId;
+
+## Catalogo
+- > Atributos: catalogoId, semanaReferencia, ativo; 
 
 ## Produto
-- > Atributos: produtoId, nome, tipo(Fruta, Legume, Verdura), preco;
+- > Atributos: produtoId, nome, preco, catalogoId;
+
+## Fruta
+- > Atributos: produtoId
+
+## Legume
+- > Atributos: produtoId
+
+## Verdura
+- > Atributos: produtoId
 
 ## Cesta
 - > Atributos: cestaId, status(Preparando, Finalizado), assinaturaId;
 
 ## Item Cesta
-- > Atributos: itemCestaId, qtd, produtoId, cestaId;
+- > Atributos: itemCestaId, quantidade, produtoId, cestaId;
 
 ## Endereço
-- > Atributos: enderecoId, cep, rua, numero, complemento, nomeDestinatario, assinaturaId;
+- > Atributos: enderecoId, cep, rua, numero, complemento, nomeDestinatario, clienteId;
+
+## Endereço Cobrança
+- > Atributos: enderecoCobracaId, cep, rua, numero, complemento, clienteId;
+
+## Entrega
+- > Atributos: entregaId, enderecoId, assinaturaId; 
 
 ## Pagamento
-- > Atributos: pagamentoId, valor, metodo, statusPagamento(Pendente, Aprovado), tokenCartao, nomeTitular, assinaturaId;
+- > Atributos: pagamentoId, valor, status(Pendente, Aprovado), assinaturaId, cartaoId, enderecoCombrancaId;
+
+## Cartao
+- > Atributos: cartaoId, nomeTitular, ultimos4Digitos, tokenCartao, clienteId
+
+## Termo de Serviço
+- > Atributos: termoId, versao, dataAceite, clienteId, aceito;
+
+
 
 # Vídeo Explicativo
 link (YouTube) = https://youtu.be/OTf_xURELyk
