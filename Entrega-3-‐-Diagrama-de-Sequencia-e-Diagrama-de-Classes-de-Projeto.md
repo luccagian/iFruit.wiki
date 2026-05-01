@@ -121,7 +121,7 @@ O sistema confirma a assinatura, exibe os dados da entrega e apresenta o número
 
 
 # Diagrama de Sequência
-<img width="1700" height="650" alt="image" src="https://github.com/user-attachments/assets/46eb7a3a-750d-4a8f-a05f-a44943e7fa2c" />
+<img width="1487" height="1117" alt="diaseq" src="https://github.com/user-attachments/assets/493b3ea0-ac49-41ed-a50c-0b0b4bd01f87" />
 
 
 # Diagrama de Classe de Projeto
