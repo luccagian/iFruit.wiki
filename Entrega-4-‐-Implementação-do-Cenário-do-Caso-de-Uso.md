@@ -125,7 +125,9 @@ O sistema confirma a assinatura, exibe os dados da entrega e apresenta o número
 
 
 # Diagrama de Classe de Projeto
-<img width="1200" height="500" alt="classdeproj" src="https://github.com/user-attachments/assets/c08b414a-1d2f-48f8-beab-373436b98f09" />
+<img width="970" height="1205" alt="ZLN1Rjiw4BppAmXVdbuU3BnU2xI88Ak5WTWEhABtZRXnYKgaIr86aY3_NfgHkWmjMVMXZMP7EyFbaBgr3ephseOn-rEg8nXeUTs0jRbpHZvq3jUrLfLyHlv_H6caGlTqHAwD-w4P-uT_clhvscgTVztdcvolIbxSvLLLLXwjf7NO0XV8Sskb0jUPy5IWTsMlzcJ1O_-USiXV6FU_ (1)" src="https://github.com/user-attachments/assets/a2de1868-e09f-42fa-a29a-721b013064a0" />
+
+
 
 # Implementação
 
