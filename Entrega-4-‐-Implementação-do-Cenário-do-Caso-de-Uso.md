@@ -122,9 +122,8 @@ O sistema confirma a assinatura, exibe os dados da entrega e apresenta o número
 
 
 
-
 # Diagrama de Sequência
-<img width="3105" height="4096" alt="sequencia" src="https://github.com/user-attachments/assets/fdbd3cdb-32a0-4d86-9881-d328eebbfb40" />
+<img width="3105" height="2100" alt="sequencia" src="https://github.com/user-attachments/assets/fdbd3cdb-32a0-4d86-9881-d328eebbfb40" />
 
 
 
