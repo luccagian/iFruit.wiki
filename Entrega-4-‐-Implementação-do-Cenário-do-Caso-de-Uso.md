@@ -117,19 +117,22 @@ O sistema confirma a assinatura, exibe os dados da entrega e apresenta o número
 
 
 # Diagrama de Classes
-<img width="1145" height="1084" alt="dominio" src="https://github.com/user-attachments/assets/a93e860d-b5e4-4de8-b114-bd0e4890cddb" />
+<img width="1151" height="1052" alt="dominio" src="https://github.com/user-attachments/assets/b0b3b80e-70c2-4970-99ca-ac764bcfdd65" />
+
 
 
 
 
 # Diagrama de Sequência
-<img width="2626" height="3390" alt="sequencia" src="https://github.com/user-attachments/assets/eca7fcda-3bc4-449a-a132-db504ea6dde0" />
+<img width="3105" height="4096" alt="sequencia" src="https://github.com/user-attachments/assets/fdbd3cdb-32a0-4d86-9881-d328eebbfb40" />
+
 
 
 
 
 # Diagrama de Classe de Projeto
-<img width="1375" height="1488" alt="classeproj" src="https://github.com/user-attachments/assets/7ab61cae-0744-4bdc-b4a4-1ceddc8c9abe" />
+<img width="1407" height="1649" alt="classeproj" src="https://github.com/user-attachments/assets/0b4b83e3-fbdc-49c0-bae1-225a6bb65964" />
+
 
 
 
@@ -139,5 +142,7 @@ O sistema confirma a assinatura, exibe os dados da entrega e apresenta o número
 
 # Vídeo Explicativo
 Entrega 1 - link (YouTube) = https://youtu.be/OTf_xURELyk
+
+Entrega 4 - link (Youtube) = 
 
 
