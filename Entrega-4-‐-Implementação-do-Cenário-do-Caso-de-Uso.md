@@ -117,17 +117,20 @@ O sistema confirma a assinatura, exibe os dados da entrega e apresenta o número
 
 
 # Diagrama de Classes
-<img width="1242" height="983" alt="dominio" src="https://github.com/user-attachments/assets/1fded20e-648f-4f39-87af-c332c0db4899" />
+<img width="1145" height="1084" alt="dominio" src="https://github.com/user-attachments/assets/a93e860d-b5e4-4de8-b114-bd0e4890cddb" />
+
 
 
 
 # Diagrama de Sequência
-<img width="2240" height="2390" alt="sequencia" src="https://github.com/user-attachments/assets/c7dde640-e2a9-4a31-8722-d360cafb8b86" />
+<img width="2626" height="3390" alt="sequencia" src="https://github.com/user-attachments/assets/eca7fcda-3bc4-449a-a132-db504ea6dde0" />
+
 
 
 
 # Diagrama de Classe de Projeto
-<img width="964" height="1205" alt="classeproj" src="https://github.com/user-attachments/assets/b4a9d4e8-6891-47b6-9a57-d07fec93b90e" />
+<img width="1375" height="1488" alt="classeproj" src="https://github.com/user-attachments/assets/7ab61cae-0744-4bdc-b4a4-1ceddc8c9abe" />
+
 
 
 
