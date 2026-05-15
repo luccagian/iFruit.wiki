@@ -139,6 +139,8 @@ O sistema confirma a assinatura, exibe os dados da entrega e apresenta o número
 
 # Implementação
 
+Acesse o REAME.md [aqui](https://github.com/luccagian/iFruit/blob/main/README.md) para mais informações da implementação.
+
 # Vídeo Explicativo
 Entrega 1 - link (YouTube) = https://youtu.be/OTf_xURELyk
 
