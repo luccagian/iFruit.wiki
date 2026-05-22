@@ -144,6 +144,6 @@ Acesse o REAME.md [aqui](https://github.com/luccagian/iFruit/blob/main/README.md
 # Vídeo Explicativo
 Entrega 1 - link (YouTube) = https://youtu.be/OTf_xURELyk
 
-Entrega 4 - link (Youtube) = https://youtu.be/jNy_1cAcb84
+Entrega 4 - link (Youtube) = https://youtu.be/3ThP5H7hqFc
 
 
